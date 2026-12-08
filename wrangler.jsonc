@@ -15,5 +15,12 @@
       "enabled": true,
       "invocation_logs": true
     }
-  }
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "cheffr-db",
+      "database_id": "c03b079b-31d1-415b-adae-8502e57e9494"
+    }
+  ]
 }
